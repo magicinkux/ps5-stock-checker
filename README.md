@@ -1,6 +1,6 @@
 # PS5 Pro stock checker
 
-Checks PlayStation Direct and Walmart for the PS5 Pro every 10 minutes using GitHub Actions. When one is in stock at $950 or less, it sends a push notification through the ntfy app. It never buys anything.
+Checks PlayStation Direct, Walmart, Lenovo and GameStop for the PS5 Pro every 10 minutes using GitHub Actions. When one is in stock at $950 or less, it sends a push notification through the ntfy app. It never buys anything.
 
 - The ntfy topic is stored as the repository secret `NTFY_TOPIC`, so it isn't visible in this public repo.
 - To run a check by hand, open the **Actions** tab, choose **Check PS5 Pro stock**, and click **Run workflow**.

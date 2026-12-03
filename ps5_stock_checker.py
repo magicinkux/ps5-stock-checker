@@ -33,6 +33,7 @@ PRODUCTS = {
     "PlayStation Direct": "https://direct.playstation.com/en-us/buy-consoles/playstation5-pro-console",
     "Walmart": "https://www.walmart.com/ip/PLAYSTATION-PS5-PRO-CONSOLE/11839818124",
     "Lenovo": "https://www.lenovo.com/us/en/p/accessories-and-software/game-consoles/gaming-consoles_gaming-consoles/78814903",
+    "GameStop": "https://www.gamestop.com/consoles-hardware/playstation-5/consoles/products/sony-playstation-5-pro-console/416188.html",
 }
 
 # Minutes between checks. Keep it at 3 or more: checking more often won't
