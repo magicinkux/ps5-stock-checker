@@ -32,6 +32,7 @@ NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "ji-ps5pro-CHANGE-ME-4821")
 PRODUCTS = {
     "PlayStation Direct": "https://direct.playstation.com/en-us/buy-consoles/playstation5-pro-console",
     "Walmart": "https://www.walmart.com/ip/PLAYSTATION-PS5-PRO-CONSOLE/11839818124",
+    "Lenovo": "https://www.lenovo.com/us/en/p/accessories-and-software/game-consoles/gaming-consoles_gaming-consoles/78814903",
 }
 
 # Minutes between checks. Keep it at 3 or more: checking more often won't
@@ -52,7 +53,8 @@ USER_AGENT = (
 IN_STOCK_PHRASES = ["add to cart", "ship it", "pick it up", "buy now"]
 OUT_PHRASES = [
     "sold out", "out of stock", "currently unavailable", "coming soon",
-    "not available", "check stores", "notify me",
+    "not available", "check stores", "notify me", "available soon",
+    "temporarily unavailable",
 ]
 
 
